@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackgroundAgentGlobalSettings">
+    <option name="selectedModelId" value="claude-sonnet-5.5" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="36668c62-b2eb-4416-9765-1c4585b39efb" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.mvn/maven.config" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/person/PersonService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/person/PersonServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/person/model/Person.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/PersonFeatureRunnerTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/steps/Hooks.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/steps/PersonFeatureSteps.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/steps/ScenarioContext.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/resources/features/PersonFeature.feature" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_C:/Users/thiago.teixeira.WNB5N4SM74BR/IdeaProjects/CucumberProject/cucumber" value="3MyDO99TC9xCv09avXfl6U9uUPt" />
+    </persistenceIdMap>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="customMavenHome" value="C:\Users\thiago.teixeira.WNB5N4SM74BR\Programas\Maven" />
+        <option name="mavenHomeTypeForPersistence" value="CUSTOM" />
+        <option name="useMavenConfig" value="false" />
+        <option name="userSettingsFile" value="C:\Users\thiago.teixeira.WNB5N4SM74BR\.m2\settings-livre.xml" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.000000519523705" />
+      <entry key="MS500" value="1.2086728818220227" />
+      <entry key="S2" value="4.1126082934067085" />
+      <entry key="S5" value="6.468476641583224" />
+      <entry key="S10" value="7.623500266386455" />
+      <entry key="S30" value="10.953674553728819" />
+      <entry key="S60" value="18.091540650740075" />
+      <entry key="M2" value="27.307978350137297" />
+      <entry key="M5" value="41.48598192483484" />
+      <entry key="M10" value="65.73152495761616" />
+      <entry key="M15" value="92.04445436680814" />
+      <entry key="M30" value="169.12394986051115" />
+      <entry key="H1" value="314.84460083292424" />
+      <entry key="H2" value="543.730885713928" />
+      <entry key="H4" value="808.9944721849408" />
+      <entry key="D1" value="1249.1372144915583" />
+      <entry key="W1" value="1361.7548593678302" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="9.189393989895045E-216" />
+      <entry key="S5" value="9.70359438365021E-87" />
+      <entry key="S10" value="1.0433057503248382E-43" />
+      <entry key="S30" value="6.433338875894408E-15" />
+      <entry key="S60" value="1.1057357697125712E-7" />
+      <entry key="M2" value="4.671332839312639E-4" />
+      <entry key="M5" value="0.07041900436911935" />
+      <entry key="M10" value="0.37528989341972074" />
+      <entry key="M15" value="0.6583991632183787" />
+      <entry key="M30" value="1.2818497145362588" />
+      <entry key="H1" value="3.1015996002617596" />
+      <entry key="H2" value="9.330867709642003" />
+      <entry key="H4" value="20.984943193681662" />
+      <entry key="D1" value="47.02688182505232" />
+      <entry key="W1" value="54.60626903717376" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.07966054189621202" />
+      <entry key="MS500" value="0.8057689249473493" />
+      <entry key="S2" value="3.9687457921104277" />
+      <entry key="S5" value="6.401366253465757" />
+      <entry key="S10" value="7.587746413822801" />
+      <entry key="S30" value="10.94008913310613" />
+      <entry key="S60" value="18.082913457957037" />
+      <entry key="M2" value="27.30286346949379" />
+      <entry key="M5" value="41.55155907032306" />
+      <entry key="M10" value="66.09972891871453" />
+      <entry key="M15" value="92.69522926760483" />
+      <entry key="M30" value="170.39888937262955" />
+      <entry key="H1" value="317.93936390509265" />
+      <entry key="H2" value="553.0533343995902" />
+      <entry key="H4" value="829.9708027820028" />
+      <entry key="D1" value="1296.1610931574676" />
+      <entry key="W1" value="1416.3606356191244" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MyAf9EqZB0a6B4TOK8SzALmVdR" />
+  <component name="ProjectSessionTemplates">
+    <option name="inlineTemplate">
+      <template>
+        <option name="fusionEnabled" value="true" />
+        <option name="fusionTierId" value="balance" />
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="fusion" />
+          </model>
+        </option>
+        <option name="targetType" value="BACKGROUND" />
+        <option name="worktreeMode" value="WORKSPACE" />
+      </template>
+    </option>
+    <option name="panelTemplate">
+      <template>
+        <option name="fusionEnabled" value="true" />
+        <option name="fusionTierId" value="balance" />
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="claude-sonnet-5.5" />
+          </model>
+        </option>
+        <option name="targetType" value="BACKGROUND" />
+        <option name="worktreeMode" value="WORKSPACE" />
+      </template>
+    </option>
+    <option name="version" value="1" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Cucumber Java.Feature: PersonFeature.executor": "Run",
+    "Cucumber Java.Scenario: Bulk creation.executor": "Run",
+    "Cucumber Java.Scenario: Creating a new person.executor": "Run",
+    "Cucumber Java.Scenario: Initializing a given list o person (1).executor": "Run",
+    "Cucumber Java.Scenario: Initializing a given list o person.executor": "Run",
+    "JUnit.PersonFeatureRunner.executor": "Run",
+    "JUnit.PersonFeatureRunnerTest.executor": "Run",
+    "Maven.cucumber [clean,install].executor": "Run",
+    "Maven.cucumber [clean].executor": "Run",
+    "Maven.cucumber [install].executor": "Run",
+    "Maven.cucumber [test].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
+    "git-widget-placeholder": "master",
+    "ignore.preview.features.used": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/thiago.teixeira.WNB5N4SM74BR/IdeaProjects/CucumberProject/cucumber/src/main/java/org/example/Main.java",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="org.example.person" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\thiago.teixeira.WNB5N4SM74BR\IdeaProjects\CucumberProject\cucumber\src\test\resources\org.example.person" />
+      <recent name="C:\Users\thiago.teixeira.WNB5N4SM74BR\IdeaProjects\CucumberProject\cucumber\src\test\resources" />
+    </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="" />
+      <recent name="org.example" />
+    </key>
+  </component>
+  <component name="RunAnythingCache">
+    <option name="myCommands">
+      <command value="mvn clean" />
+      <command value="mvn install" />
+      <command value="mvn test" />
+      <command value="mvn clean install" />
+    </option>
+  </component>
+  <component name="RunManager" selected="JUnit.PersonFeatureRunnerTest">
+    <configuration name="Feature: PersonFeature" type="CucumberJavaRunConfigurationType" factoryName="Cucumber java" temporary="true" nameIsGenerated="true">
+      <option name="CUCUMBER_CORE_VERSION" value="7" />
+      <option name="FILE_PATH" value="$PROJECT_DIR$/src/test/resources/features/PersonFeature.feature" />
+      <option name="MAIN_CLASS_NAME" value="io.cucumber.core.cli.Main" />
+      <module name="cucumber" />
+      <option name="PROGRAM_PARAMETERS" value=" --plugin teamcity" />
+      <option name="SUGGESTED_NAME" value="Feature: PersonFeature" />
+      <option name="WORKING_DIRECTORY" value="$MODULE_WORKING_DIR$" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="io.cucumber.core.cli.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Scenario: Bulk creation" type="CucumberJavaRunConfigurationType" factoryName="Cucumber java" temporary="true" nameIsGenerated="true">
+      <option name="CUCUMBER_CORE_VERSION" value="7" />
+      <option name="FILE_PATH" value="$PROJECT_DIR$/src/test/resources/features/PersonFeature.feature" />
+      <option name="MAIN_CLASS_NAME" value="io.cucumber.core.cli.Main" />
+      <module name="cucumber" />
+      <option name="NAME_FILTER" value="^Bulk creation$" />
+      <option name="PROGRAM_PARAMETERS" value=" --plugin teamcity --name &quot;^Bulk creation$&quot;" />
+      <option name="SUGGESTED_NAME" value="Scenario: Bulk creation" />
+      <option name="WORKING_DIRECTORY" value="$MODULE_WORKING_DIR$" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="io.cucumber.core.cli.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Scenario: Creating a new person" type="CucumberJavaRunConfigurationType" factoryName="Cucumber java" temporary="true" nameIsGenerated="true">
+      <option name="CUCUMBER_CORE_VERSION" value="7" />
+      <option name="FILE_PATH" value="$PROJECT_DIR$/src/test/resources/features/PersonFeature.feature" />
+      <option name="MAIN_CLASS_NAME" value="io.cucumber.core.cli.Main" />
+      <module name="cucumber" />
+      <option name="NAME_FILTER" value="^Creating a new person$" />
+      <option name="PROGRAM_PARAMETERS" value=" --plugin teamcity --name &quot;^Creating a new person$&quot;" />
+      <option name="SUGGESTED_NAME" value="Scenario: Creating a new person" />
+      <option name="WORKING_DIRECTORY" value="$MODULE_WORKING_DIR$" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="io.cucumber.core.cli.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Scenario: Initializing a given list o person (1)" type="CucumberJavaRunConfigurationType" factoryName="Cucumber java" temporary="true" nameIsGenerated="true">
+      <option name="CUCUMBER_CORE_VERSION" value="7" />
+      <option name="FILE_PATH" value="$PROJECT_DIR$/src/test/resources/org.example.person/PersonFeature.feature" />
+      <option name="MAIN_CLASS_NAME" value="io.cucumber.core.cli.Main" />
+      <module name="cucumber" />
+      <option name="NAME_FILTER" value="^Initializing a given list o person$" />
+      <option name="PROGRAM_PARAMETERS" value=" --plugin teamcity --name &quot;^Initializing a given list o person$&quot;" />
+      <option name="SUGGESTED_NAME" value="Scenario: Initializing a given list o person" />
+      <option name="WORKING_DIRECTORY" value="$MODULE_WORKING_DIR$" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="io.cucumber.core.cli.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="PersonFeatureRunnerTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="cucumber" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="steps.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="PersonFeatureRunnerTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.PersonFeatureRunnerTest" />
+        <item itemvalue="Cucumber Java.Feature: PersonFeature" />
+        <item itemvalue="Cucumber Java.Scenario: Bulk creation" />
+        <item itemvalue="Cucumber Java.Scenario: Creating a new person" />
+        <item itemvalue="Cucumber Java.Scenario: Initializing a given list o person (1)" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+        <option value="bundled-js-predefined-d6986cc7102b-9f26556bf277-JavaScript-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="36668c62-b2eb-4416-9765-1c4585b39efb" name="Changes" comment="" />
+      <created>1796312534099</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796312534099</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
